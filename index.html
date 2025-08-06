@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kenya’s Big Five</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <style>
+        
+        :root{
+            green:#2e7d32;
+            yellow:#ffd600;
+            cream:#faf7f0;
+            gold:#c9a75a;
+            dark:#222;
+        }
+        *{margin:0;padding:0;box-sizing:border-box;}
+
+        
+        html,body{
+            max-width:100%;
+            overflow-x:hidden;
+        }
+        /* ------------------------------------- */
+
+        body{
+            font-family:'Lato',sans-serif;
+            background:linear-gradient(135deg,var(--cream) 70%,rgba(201,167,90,.08) 100%);
+            color:var(--dark);
+            line-height:1.6;
+        }
+        h1,h2,h3{font-family:'Merriweather',serif;color:var(--green);}
+        img{max-width:100%;display:block;border-radius:4px;height:auto;} /* ← FIX 2 */
+        a{color:var(--green);text-decoration:none;}
+        a:hover{color:var(--yellow);}
+        section{padding:60px 8%;}
+
+        
+        .hero{
+            background:linear-gradient(rgba(46,125,50,.75),rgba(255,214,0,.45)),
+                       url('hero-bg.jpg') center/cover no-repeat;
+            min-height:65vh;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:#fff;
+        }
+        .hero h1{font-size:3rem;margin-bottom:0.5rem;}
+        .hero p{font-size:1.2rem;letter-spacing:1px;}
+
+        
+        nav{
+            background:#fff;
+            box-shadow:0 2px 4px rgba(0,0,0,.1);
+            position:sticky;
+            top:0;
+            z-index:1000;
+        }
+        nav ul{
+            list-style:none;
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+        }
+        nav li{margin:0 15px;}
+        nav a{
+            display:block;
+            padding:15px 5px;
+            font-weight:bold;
+            border-bottom:3px solid transparent;
+            transition:.3s;
+        }
+        nav a:hover{border-bottom:3px solid var(--yellow);}
+
+      
+        .big-five{
+            display:grid;
+            gap:40px;
+            grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+        }
+        .animal-card{
+            background:#fff;
+            border:1px solid rgba(201,167,90,.25);
+            border-radius:8px;
+            overflow:hidden;
+            display:flex;
+            flex-direction:column;
+            transition:transform .3s;
+        }
+        .animal-card:hover{transform:translateY(-5px);}
+        .animal-card img{
+            height:220px;
+            object-fit:cover;
+            border-bottom:3px solid var(--yellow);
+        }
+        .animal-card .content{
+            padding:20px;
+            flex:1;
+        }
+        .animal-card h3{margin-bottom:10px;font-size:1.4rem;}
+        .animal-card p{font-size:.95rem;color:#555;}
+
+       
+        footer{
+            background:var(--green);
+            color:#fff;
+            text-align:center;
+            padding:25px 8%;
+        }
+        footer p{font-size:.9rem;}
+
+        
+        @media(max-width:600px){
+            .hero h1{font-size:2.2rem;}
+            .hero{padding:0 15px;} /* ← FIX 3 */
+            section{padding:40px 5%;}
+        }
+    </style>
+</head>
+
+<body>
+    <header class="hero">
+        <h1>Welcome to Kenya’s Big Five</h1>
+        <p>Discover the lion, leopard, rhinoceros, elephant & buffalo.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#lion">Lion</a></li>
+            <li><a href="#leopard">Leopard</a></li>
+            <li><a href="#rhino">Rhinoceros</a></li>
+            <li><a href="#elephant">Elephant</a></li>
+            <li><a href="#buffalo">Buffalo</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>The Big Five</h2>
+            <div class="big-five">
+                <article id="lion" class="animal-card">
+                    <img src="/Assets/Images/lion.png" alt="Lion in Maasai Mara">
+                    <div class="content">
+                        <h3>Lion – King of the Savannah</h3>
+                        <p>The iconic African lion roams the open plains of Maasai Mara...</p>
+                    </div>
+                </article>
+
+                <article id="leopard" class="animal-card">
+                    <img src="/Assets/Images/Leopard.png" alt="Leopard resting on tree">
+                    <div class="content">
+                        <h3>Leopard – Master of Stealth</h3>
+                        <p>Elusive and solitary, leopards are best spotted...</p>
+                    </div>
+                </article>
+
+                <article id="rhino" class="animal-card">
+                    <img src="Assets/Images/Rhino.png" alt="Black rhino at Ol Pejeta">
+                    <div class="content">
+                        <h3>Rhinoceros – Gentle Armoured Giant</h3>
+                        <p>Both black and white rhinos thrive under 24-hour protection...</p>
+                    </div>
+                </article>
+
+                <article id="elephant" class="animal-card">
+                    <img src="Assets/Images/Elephant.png" alt="Elephant herd in Amboseli">
+                    <div class="content">
+                        <h3>Elephant – Wise Matriarch of the Wild</h3>
+                        <p>Amboseli’s swamps host some of Africa’s largest-tusked elephants...</p>
+                    </div>
+                </article>
+
+                <article id="buffalo" class="animal-card">
+                    <img src="/Assets/Images/Buffalo.png" alt="Cape buffalo herd">
+                    <div class="content">
+                        <h3>Buffalo – The Black Death</h3>
+                        <p>Formidable herds graze throughout Maasai Mara and Tsavo...</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Kenya Big Five Safari Guide. </p>
+    </footer>
+</body>
+</html>
